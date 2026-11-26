@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[97367,["/drive/_next/static/chunks/4de2d2cffbcb49a0.js","/drive/_next/static/chunks/33d3f2c0cda968c7.js"],"ViewportBoundary"]
+3:I[97367,["/drive/_next/static/chunks/4de2d2cffbcb49a0.js","/drive/_next/static/chunks/33d3f2c0cda968c7.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[27201,["/drive/_next/static/chunks/4de2d2cffbcb49a0.js","/drive/_next/static/chunks/33d3f2c0cda968c7.js"],"IconMark"]
+0:{"buildId":"MCG7KVCWgCyqdnfXyHCDn","rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#101617"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Team Drive — GitHub-powered file sharing"}],["$","meta","1",{"name":"description","content":"A Google Drive-style file browser hosted on GitHub Pages. Anyone can view and download; trusted collaborators can upload."}],["$","link","2",{"rel":"icon","href":"/favicon.svg","type":"image/svg+xml"}],["$","$L5","3",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
