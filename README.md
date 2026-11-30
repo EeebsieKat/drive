@@ -84,6 +84,28 @@ URL parameters override everything (great for sharing a specific drive):
 
 ---
 
+## Organizing files: multi-select & drag-and-drop
+
+The drive works like Google Drive / your file manager:
+
+- **Select**: click an item. **Add to selection**: Ctrl+click (⌘+click on Mac).
+  **Range**: Shift+click. **Select everything**: Ctrl+A (⌘+A). **Clear**:
+  Esc, or click empty space, or the ✕ on the selection bar.
+- **Selection bar**: whenever something is selected, a floating bar appears
+  with **Download** (files only — folders are skipped), **Rename** (single
+  item), **Move** and **Delete**.
+- **Move by dragging**: drag any selected item(s) onto a folder, onto a
+  breadcrumb, onto “All files” in the sidebar, or onto empty space to move
+  them into the folder you have open. A folder glows teal when it's a valid
+  drop target; dragging multiple items shows a count badge.
+- Moves, renames and deletes of many files land in **one atomic git commit**
+  (a multi-file move is a single revertable change), and name clashes at the
+  destination are refused with a clear message instead of overwriting.
+- **Keyboard**: Enter opens, Space toggles selection, Delete/Backspace opens
+  the delete confirmation, Esc clears the selection.
+
+---
+
 ## Notes & limits
 
 - **Anonymous viewers** share GitHub's 60 requests/hour/IP API limit. The app
